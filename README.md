@@ -3,6 +3,7 @@
 Individual project for CS311: Introduction to Theoretical Computer Science.
 
 **Paper:** Simultaneous Finite Automata: An Efficient Data-Parallel Model for Regular Expression Matching
+
 R. Sin'ya, K. Matsuzaki, M. Sassa. ICPP 2013.
 
 **arXiv:** https://arxiv.org/abs/1405.0562
